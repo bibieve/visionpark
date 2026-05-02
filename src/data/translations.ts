@@ -1,0 +1,32 @@
+export const translations = {
+  th: {
+    availableTotal: "ว่างทั้งหมด",
+    occupiedTotal: "ใช้งานแล้ว",
+    remainingTotal: "เหลืออยู่",
+    zone: "โซน",
+    available: "ว่าง",
+    occupied: "จอดแล้ว",
+    zone1: "โซน 1",
+    zone2: "โซน 2",
+    graphTitle: "สถิติรายชั่วโมง",
+    historyDay1: "วันนี้",
+    historyDay2: "เมื่อวาน",
+    historyDay3: "2 วันที่แล้ว",
+    zone2Mock: "โซน 2 ยังไม่เปิดใช้งาน",
+  },
+  en: {
+    availableTotal: "Total Available",
+    occupiedTotal: "Total Occupied",
+    remainingTotal: "Total Remaining",
+    zone: "Zone",
+    available: "Available",
+    occupied: "Occupied",
+    zone1: "Zone 1",
+    zone2: "Zone 2",
+    graphTitle: "Hourly Statistics",
+    historyDay1: "Today",
+    historyDay2: "Yesterday",
+    historyDay3: "2 Days ago",
+    zone2Mock: "Zone 2 Not Available",
+  }
+};
